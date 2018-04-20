@@ -1,9 +1,10 @@
 
 User Stories | Name| As a < type of user >, I want < some goal > so that < some reason > | issue | Task Id | Task
 -- | -- | -- | -- | -- | --
-HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.044 | Tarea 4 - Configurar interfaz y links disponibles para el CRUD de habitaciones
-HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.044 | Tarea 4 - Configurar interfaz y links disponibles para el CRUD de habitaciones
-HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.044 | Tarea 4 - Configurar interfaz y links disponibles para el CRUD de habitaciones
+HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.01 | Tarea 1- Pruebas previas a tarea
+HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.02 | Tarea 2 -Definir los atributos necesarios para el CRUD de habitaciones
+HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.03 | Tarea 3 - Crear CRUD de habitaciones
+HU04 | Gestión del habitaciones | Como administrador de la plataforma, quiero poder gestionar habitaciones y su disponibilidad, para poder alquilarlas | issue#0404 | T04.04 | Tarea 4 - Configurar interfaz y links disponibles para el CRUD de habitaciones
 
 
 
