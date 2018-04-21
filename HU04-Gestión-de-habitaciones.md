@@ -31,6 +31,35 @@ Modify Entity Habitacion
 ```
 
 
+[Migración de Base de Datos](https://github.com/gmunumel/MIW_Scrum/commit/7be7820714f7398e5e967bf10d46e461af0ddbd6)
+
+La licencia de cada paquete la concede su propietario. NuGet no se hace responsable de los paquetes de terceros ni concede ninguna licencia sobre ellos. Algunos paquetes pueden incluir dependencias que se rigen por licencias adicionales. Siga la URL de origen del paquete (fuente) para determinar cualquier dependencia.
+
+Versión de host 4.5.0.4685 de la Consola del Administrador de paquetes
+
+Escriba 'get-help NuGet' para ver todos los comandos de NuGet disponibles.
+
+**PM> enable-migrations**
+Se han encontrado varios tipos de contexto en el ensamblado 'RestRoomApp'.
+Para habilitar las migraciones para 'RestRoomApp.Models.ApplicationDbContext', use Enable-Migrations -ContextTypeName RestRoomApp.Models.ApplicationDbContext.
+Para habilitar las migraciones para 'RestRoomApp.DAL.RestRoomAppContext', use Enable-Migrations -ContextTypeName RestRoomApp.DAL.RestRoomAppContext.
+PM> Enable-Migrations -ContextTypeName RestRoomApp.Models.ApplicationDbContext
+Comprobando si el contexto indica una base de datos existente...
+Se ha detectado una base de datos creada con un inicializador de base de datos. La migración con scaffold '201804210659384_InitialCreate' corresponde a la base de datos existente. Para usar una migración automática en su lugar, elimine la carpeta Migrations y especifique el parámetro -EnableAutomaticMigrations para ejecutar de nuevo Enable-Migrations.
+Se ha habilitado Migraciones de Code First para el proyecto RestRoomApp.
+
+**PM> add-migration Inicial**
+Aplicando técnica scaffolding a la migración 'Inicial'.
+El código del diseñador de este archivo de migración incluye una instantánea del modelo actual de Code First. Esta instantánea se usa para calcular los cambios que se producirán en el modelo al aplicar la técnica scaffolding a la siguiente migración. Si realiza otros cambios en el modelo y desea incluirlos en esta migración, deberá ejecutar de nuevo 'Add-Migration Inicial' para volver a aplicar la técnica scaffolding.
+
+**PM> update-database**
+Especifique la marca '-Verbose' para ver las instrucciones SQL que se están aplicando a la base de datos de destino.
+Aplicando migraciones explícitas: [201804210744281_Inicial].
+Aplicando migración explícita: 201804210744281_Inicial.
+Ejecutando el método Seed.
+
+**PM>** 
+
 
 
 
