@@ -3,3 +3,4 @@
 ![](https://github.com/gmunumel/MIW_Scrum/blob/develop/RestRoomApp/Images/frame3.PNG)
 ![](https://github.com/gmunumel/MIW_Scrum/blob/develop/RestRoomApp/Images/frame4.PNG)
 ![](https://github.com/gmunumel/MIW_Scrum/blob/develop/RestRoomApp/Images/frame5.PNG)
+![](https://github.com/gmunumel/MIW_Scrum/blob/develop/RestRoomApp/Images/frame6.PNG)
