@@ -43,7 +43,8 @@ Escriba 'get-help NuGet' para ver todos los comandos de NuGet disponibles.
 Se han encontrado varios tipos de contexto en el ensamblado 'RestRoomApp'.
 Para habilitar las migraciones para 'RestRoomApp.Models.ApplicationDbContext', use Enable-Migrations -ContextTypeName RestRoomApp.Models.ApplicationDbContext.
 Para habilitar las migraciones para 'RestRoomApp.DAL.RestRoomAppContext', use Enable-Migrations -ContextTypeName RestRoomApp.DAL.RestRoomAppContext.
-PM> Enable-Migrations -ContextTypeName RestRoomApp.Models.ApplicationDbContext
+
+**PM> Enable-Migrations -ContextTypeName RestRoomApp.Models.ApplicationDbContext**
 Comprobando si el contexto indica una base de datos existente...
 Se ha detectado una base de datos creada con un inicializador de base de datos. La migración con scaffold '201804210659384_InitialCreate' corresponde a la base de datos existente. Para usar una migración automática en su lugar, elimine la carpeta Migrations y especifique el parámetro -EnableAutomaticMigrations para ejecutar de nuevo Enable-Migrations.
 Se ha habilitado Migraciones de Code First para el proyecto RestRoomApp.
@@ -59,7 +60,6 @@ Aplicando migración explícita: 201804210744281_Inicial.
 Ejecutando el método Seed.
 
 **PM>** 
-
 
 
 
